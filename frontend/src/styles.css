@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-body bg-colsubsidio-paper text-gray-800;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-titles;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-colsubsidio-gold text-colsubsidio-dark font-semibold px-6 py-3 rounded-lg 
+           hover:bg-colsubsidio-goldHover transition-all duration-200 
+           shadow-md hover:shadow-lg active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-colsubsidio-dark text-white font-semibold px-6 py-3 rounded-lg 
+           hover:bg-colsubsidio-darkLight transition-all duration-200 
+           shadow-md hover:shadow-lg active:scale-95;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-card p-6 transition-all duration-200;
+  }
+  
+  .card-hover {
+    @apply card hover:shadow-cardHover hover:-translate-y-1;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg 
+           focus:ring-2 focus:ring-colsubsidio-gold focus:border-colsubsidio-gold 
+           outline-none transition-all duration-200 font-body;
+  }
+  
+  .console-line {
+    @apply font-mono text-sm leading-relaxed;
+  }
+}
